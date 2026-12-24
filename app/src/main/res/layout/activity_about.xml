@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_emerald_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="top|center_horizontal"
+        android:paddingTop="128dp"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="28dp">
+
+        <ImageView
+            android:layout_width="105dp"
+            android:layout_height="105dp"
+            android:src="@drawable/ic_logo_zakatgold"
+            android:scaleType="fitCenter"
+            android:contentDescription="ZakatGold Logo"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ZakatGold"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#E5C158"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A mobile application designed to estimate gold zakat payment for both Keeping (85g uruf) and Wearing (200g uruf) categories."
+            android:textSize="13.5sp"
+            android:textColor="#CFE0DA"
+            android:gravity="center"
+            android:layout_marginBottom="22dp" />
+
+        <!-- Developer Information Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:background="@drawable/bg_gold_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Developer Information"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:textColor="#E5C158"
+                android:layout_marginBottom="10dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#66D4AF37"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Name: Sumaiyah binti Suhaimi\nStudent No: 2024229828\nGroup: CDCS2405A\nProgramme Code: CDCS240"
+                android:textSize="14.5sp"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:lineSpacingExtra="7dp" />
+        </LinearLayout>
+
+        <!-- GitHub Link Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:background="@drawable/bg_gold_card"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Application Website (GitHub)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#E5C158"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvGithubLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="https://github.com/mayasuhaimi41/ZakatGold"
+                android:autoLink="web"
+                android:textColorLink="#F3D986"
+                android:textColor="#F3D986"
+                android:textSize="14.5sp"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Sumaiyah Suhaimi. All Rights Reserved."
+            android:textSize="12.5sp"
+            android:textColor="#8FAEA3"
+            android:gravity="center" />
+    </LinearLayout>
+</ScrollView>

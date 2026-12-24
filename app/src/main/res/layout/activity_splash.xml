@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_emerald_gradient"
+    android:padding="28dp">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="155dp"
+        android:layout_height="155dp"
+        android:src="@drawable/ic_logo_zakatgold"
+        android:scaleType="fitCenter"
+        android:contentDescription="ZakatGold Logo"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ZakatGold"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:textColor="#E5C158"
+        android:letterSpacing="0.06" />
+
+    <View
+        android:layout_width="70dp"
+        android:layout_height="2dp"
+        android:background="#D4AF37"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gold Zakat Estimator"
+        android:textSize="15sp"
+        android:textColor="#D5E3DD"
+        android:letterSpacing="0.04" />
+
+    <ProgressBar
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="36dp"
+        android:indeterminateTint="#D4AF37" />
+</LinearLayout>

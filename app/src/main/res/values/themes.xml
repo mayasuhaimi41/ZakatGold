@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ZakatGold" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#08241C</item>
+        <item name="colorPrimaryVariant">#051812</item>
+        <item name="colorOnPrimary">#E5C158</item>
+        <item name="colorSecondary">#D4AF37</item>
+        <item name="colorOnSecondary">#08241C</item>
+        <item name="android:statusBarColor">#051812</item>
+        <item name="actionBarStyle">@style/ZakatGoldActionBar</item>
+
+        <!-- Remove duplicate Android 12+ system splash screen -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">#0A2E24</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration" tools:targetApi="31">0</item>
+    </style>
+
+    <style name="ZakatGoldActionBar" parent="Widget.MaterialComponents.ActionBar.Primary">
+        <item name="titleTextStyle">@style/ZakatGoldActionBarTitle</item>
+    </style>
+
+    <style name="ZakatGoldActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">#E5C158</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

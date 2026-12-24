@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_emerald_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="18dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gold Zakat Calculator"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#E5C158"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter your gold weight, choose the category (Keep: 85g / Wear: 200g), and input the current gold price per gram."
+            android:textSize="12.5sp"
+            android:textColor="#BFD4CC"
+            android:gravity="center"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Input Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_gold_card"
+            android:padding="18dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gold Weight (grams)"
+                android:textSize="13.5sp"
+                android:textStyle="bold"
+                android:textColor="#E5C158"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/etWeight"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="e.g. 100"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#7B9B90"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Type of Gold"
+                android:textSize="13.5sp"
+                android:textStyle="bold"
+                android:textColor="#E5C158"
+                android:layout_marginBottom="8dp" />
+
+            <RadioGroup
+                android:id="@+id/rgType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <RadioButton
+                    android:id="@+id/rbKeep"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="Keep (85g)"
+                    android:textStyle="bold"
+                    android:textColor="#08241C"
+                    android:background="@drawable/bg_radio_selector"
+                    android:checked="true"
+                    android:layout_marginEnd="10dp" />
+
+                <RadioButton
+                    android:id="@+id/rbWear"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="Wear (200g)"
+                    android:textStyle="bold"
+                    android:textColor="#E5C158"
+                    android:background="@drawable/bg_radio_selector" />
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Current Gold Value / gram (RM)"
+                android:textSize="13.5sp"
+                android:textStyle="bold"
+                android:textColor="#E5C158"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/etValue"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="e.g. 280"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#7B9B90"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="20dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnCalculate"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1.3"
+                    android:text="Calculate Zakat"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#08241C"
+                    android:background="@drawable/bg_btn_gold"
+                    android:layout_marginEnd="10dp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnReset"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="0.8"
+                    android:text="Reset"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#E5C158"
+                    android:background="@drawable/bg_btn_outline_gold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Results Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_gold_card"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Calculation Results"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:textColor="#E5C158"
+                android:gravity="center"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Row 1: Total Value -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Total Value of Gold"
+                    android:textSize="14sp"
+                    android:textColor="#D5E3DD" />
+
+                <TextView
+                    android:id="@+id/tvTotalValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RM 0.00"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <!-- Row 2: Zakat Payable -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Zakat Payable Value"
+                    android:textSize="14sp"
+                    android:textColor="#D5E3DD" />
+
+                <TextView
+                    android:id="@+id/tvZakatPayable"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RM 0.00"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#66D4AF37"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Row 3: Total Zakat -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Total Zakat (2.5%)"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#E5C158" />
+
+                <TextView
+                    android:id="@+id/tvTotalZakat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RM 0.00"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#F3D986" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvNotice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter your values above and tap Calculate Zakat."
+                android:textSize="12.5sp"
+                android:textStyle="italic"
+                android:textColor="#A7C4BA"
+                android:gravity="center"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
